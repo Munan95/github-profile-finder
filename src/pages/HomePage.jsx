@@ -90,8 +90,8 @@ const HomePage = () => {
 
                 <div className="flex flex-col gap-2 text-slate-700 text-base">
 
-                  <p className="">Username:{user.login}</p>
-                  <p className="">Bio:{user.bio || "None"}</p>
+                  <p className="">Username:{" "}{user.login}</p>
+                  <p className="">Bio:{" "}{user.bio || "None"}</p>
 
                   <p className="">
                     📅 Joined GitHub:{" "}
@@ -103,13 +103,13 @@ const HomePage = () => {
                   </p>
 
                   <a className="" href={user.blog || "None"}>
-                    🌐Website/Blog:<span className="text-sky-700 underline">{user.blog}</span>
+                    🌐Website/Blog:{" "}<span className="text-sky-700 underline">{user.blog}</span>
                   </a>
-                  <p className="">Email:{user.email || "None"}</p>
-                  <p className="">X:{user.twitter_username || "None"}</p>
+                  <p className="">📧Email:{" "}{user.email || "None"}</p>
+                  <p className="">X:{" "}{user.twitter_username || "None"}</p>
 
                   <p className="">
-                    Hireable:{user.hireable || "Not hireable or info hidden"}
+                    Hireable:{" "}{user.hireable || "Not hireable or info hidden"}
                   </p>
 
                   <div className="flex flex-row gap-4">
@@ -127,8 +127,8 @@ const HomePage = () => {
                     </div>
                   </div>
 
-                  <p className="">📍Location:{user.location || "None"}</p>
-                  <p className="">🏢Company:{user.company || "None"}</p>
+                  <p className="">📍Location:{" "}{user.location || "None"}</p>
+                  <p className="">🏢Company:{" "}{user.company || "None"}</p>
                 </div>
               </div>
             </>
