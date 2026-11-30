@@ -40,6 +40,8 @@ const HomePage = () => {
           transition: Bounce,
         });
         setError("User not found!");
+        setUser(null);
+        return;
       }
 
       const data = await respons.json();
