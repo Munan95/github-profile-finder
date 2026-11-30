@@ -50,12 +50,10 @@ const HomePage = () => {
     }
   };
 
-  console.log(user);
-
   return (
     <>
       <div className="flex justify-center items-center min-h-screen bg-gray-700/5">
-        <div className="flex flex-col items-center bg-white/90 px-9 py-12 rounded-xl">
+        <div className="flex flex-col bg-white/90 p-8 rounded-xl">
           <div className="flex flex-col">
 
             <p className="text-3xl font-bold text-slate-800 mb-5">
@@ -66,13 +64,13 @@ const HomePage = () => {
               value={userName}
               onChange={(e) => setUserName(e.target.value)}
               type="text"
-              className="border-2 border-slate-200 my-2 p-2 w-110"
+              className="flex border-2 border-slate-200 my-2 py-1.5 pl-2 pr-50"
               placeholder="Enter a github user name..."
             />
 
             <button
               onClick={searchUser}
-              className="my-2 px-4 py-3 w-110 text-white bg-slate-700 hover:bg-slate-800 transition-all duration-300"
+              className="my-2 px-50 py-3 text-white bg-slate-700 hover:bg-slate-800 transition-all duration-300"
             >
               Search
             </button>
@@ -82,22 +80,22 @@ const HomePage = () => {
           </div>
         {user && (
             <>
-              <div className="flex flex-col gap-1">
-                <div>
-                  <img src={user.avatar_url} alt="Avater" className="w-20" />
+              <div className="flex flex-col gap-2 mt-3">
+                <div className="flex justify-center">
+                  <img src={user.avatar_url} alt="Avater" className="w-25 rounded-full" />
                 </div>
-                <h2 className="text-emerald-700">{user.name || user.login}</h2>
-                <p className="text-base text-emerald-700">User name:{user.login}</p>
-                <p className="text-base text-emerald-700">Website:{user.blog}</p>
-                <p className="text-base text-emerald-700">Email:{user.email || "No email found!"}</p>
-                <p className="text-base text-emerald-700">Bio:{user.bio || "No bio found!"}</p>
-                <p className="text-base text-emerald-700">Gists url:{user.gists_url}</p>
-                <p className="text-base text-emerald-700">Hireable:{user.hireable}</p>
-                <p className="text-base text-emerald-700">Followers:{user.followers}</p>
-                <p className="text-base text-emerald-700">Following:{user.following}</p>
-                <p className="text-base text-emerald-700">Public Repo:{user.public_repos}</p>
-                <p className="text-base text-emerald-700">Location:{user.location}</p>
-                <p className="text-base text-emerald-700">Company:{user.company}</p>
+                <p className="text-2xl font-bold mb-2">{user.name || user.login}</p>
+                <div className="flex flex-col gap-2 text-slate-700 text-base">
+                <p className="">User name:{user.login}</p>
+                <p className="">Website:{user.blog}</p>
+                <p className="">Email:{user.email || "No email found!"}</p>
+                <p className="">Bio:{user.bio || "No bio found!"}</p>
+                <p className="">Followers:{user.followers}</p>
+                <p className="">Following:{user.following}</p>
+                <p className="">Public Repo:{user.public_repos}</p>
+                <p className="">Location:{user.location}</p>
+                <p className="">Company:{user.company}</p>
+                </div>
               </div>
             </>
           )}
