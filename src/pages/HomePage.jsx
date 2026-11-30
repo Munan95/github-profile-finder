@@ -54,11 +54,15 @@ const HomePage = () => {
   return (
     <>
       <div className="flex justify-center items-center min-h-screen bg-gray-700/5">
-        <div className="flex flex-col bg-white/90 p-8 rounded-xl">
+        <div className="flex flex-col bg-white/90 p-8 rounded-xl mt-5">
           <div className="flex flex-col">
 
-            <p className="text-3xl font-bold text-slate-800 mb-5">
-              GitHub Profile Finder!
+            <p className="text-4xl font-bold text-slate-800">
+              🐙 GitHub Profile Finder
+            </p>
+
+            <p className="text-xs text-slate-600 my-4">
+              Enter a GitHub username to view their profile, repositories, events, and commits.
             </p>
 
             <input
@@ -71,7 +75,7 @@ const HomePage = () => {
 
             <button
               onClick={searchUser}
-              className="my-2 px-50 py-3 text-white bg-slate-700 hover:bg-slate-800 transition-all duration-300"
+              className="my-2 px-50 py-3 text-white bg-slate-800 hover:bg-slate-900 transition-all duration-300"
             >
               Search
             </button>
@@ -105,25 +109,25 @@ const HomePage = () => {
                   </p>
 
                   <a className="" href={user.blog || "None"}>
-                    🌐 <span className="font-semibold">Website/Blog:</span>{" "}<span className="text-sky-700 underline">{user.blog}</span>
+                    🌐 <span className="font-semibold">Website/Blog:</span>{" "}<span className="text-sky-700 hover:underline">{user.blog}</span>
                   </a>
                   <p className="">📧 <span className="font-semibold">Email:</span>{" "}{user.email || "None"}</p>
-                  <p className=""><span className="font-semibold">X:</span>{" "}{user.twitter_username || "None"}</p>
+                  <p className="">🐦 <span className="font-semibold">X:</span>{" "}{user.twitter_username || "None"}</p>
 
                   <p className="">
                     <span className="font-semibold">Hireable:</span>{" "}{user.hireable || "Not hireable or info hidden"}
                   </p>
 
-                  <div className="flex flex-row gap-4">
-                    <div className="flex flex-col gap-2">
+                  <div className="flex flex-row gap-6">
+                    <div className="flex flex-col items-center gap-1">
                       <p className="font-semibold">Repos</p>
                       <p className="">{user.public_repos}</p>
                     </div>
-                    <div className="flex flex-col gap-2">
+                    <div className="flex flex-col items-center gap-1">
                       <p className="font-semibold">Followers</p>
                       <p className="">{user.followers}</p>
                     </div>
-                    <div className="flex flex-col gap-2">
+                    <div className="flex flex-col items-center gap-1">
                       <p className="font-semibold">Following</p>
                       <p className="">{user.following}</p>
                     </div>
