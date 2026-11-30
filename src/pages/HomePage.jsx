@@ -86,17 +86,17 @@ const HomePage = () => {
                   <img src={user.avatar_url} alt="" className="w-25 rounded-full" />
                 </div>
 
-                <p className="text-2xl font-bold mb-2">{user.name || user.login}</p>
+                <p className="text-2xl font-semibold mb-2">{user.name || user.login}</p>
 
                 <div className="flex flex-col gap-2 text-slate-700 text-base">
 
-                  <p className="">Username: {user.login}</p>
+                  <p className=""><span className="font-semibold">Username:</span> {user.login}</p>
                   <div className="w-140">
-                    <p className="wrap-break-word">Bio: {user.bio || "None"}</p>
+                    <p className="wrap-break-word"><span className="font-semibold">Bio:</span> {user.bio || "None"}</p>
                   </div>
 
                   <p className="">
-                    📅 Joined GitHub:{" "}
+                    📅 <span className="font-semibold">Joined GitHub:</span>{" "}
                     {new Date(user.created_at).toLocaleDateString("en-US", {
                       year: "numeric",
                       month: "long",
@@ -105,32 +105,32 @@ const HomePage = () => {
                   </p>
 
                   <a className="" href={user.blog || "None"}>
-                    🌐Website/Blog:{" "}<span className="text-sky-700 underline">{user.blog}</span>
+                    🌐 <span className="font-semibold">Website/Blog:</span>{" "}<span className="text-sky-700 underline">{user.blog}</span>
                   </a>
-                  <p className="">📧Email:{" "}{user.email || "None"}</p>
-                  <p className="">X:{" "}{user.twitter_username || "None"}</p>
+                  <p className="">📧 <span className="font-semibold">Email:</span>{" "}{user.email || "None"}</p>
+                  <p className=""><span className="font-semibold">X:</span>{" "}{user.twitter_username || "None"}</p>
 
                   <p className="">
-                    Hireable:{" "}{user.hireable || "Not hireable or info hidden"}
+                    <span className="font-semibold">Hireable:</span>{" "}{user.hireable || "Not hireable or info hidden"}
                   </p>
 
                   <div className="flex flex-row gap-4">
                     <div className="flex flex-col gap-2">
-                      <p className="">Repos</p>
+                      <p className="font-semibold">Repos</p>
                       <p className="">{user.public_repos}</p>
                     </div>
                     <div className="flex flex-col gap-2">
-                      <p className="">Followers</p>
+                      <p className="font-semibold">Followers</p>
                       <p className="">{user.followers}</p>
                     </div>
                     <div className="flex flex-col gap-2">
-                      <p className="">Following</p>
+                      <p className="font-semibold">Following</p>
                       <p className="">{user.following}</p>
                     </div>
                   </div>
 
-                  <p className="">📍Location:{" "}{user.location || "None"}</p>
-                  <p className="">🏢Company:{" "}{user.company || "None"}</p>
+                  <p className="">📍<span className="font-semibold">Location:</span>{" "}{user.location || "None"}</p>
+                  <p className="">🏢<span className="font-semibold">Company:</span>{" "}{user.company || "None"}</p>
                 </div>
               </div>
             </>
