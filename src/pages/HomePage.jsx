@@ -83,15 +83,17 @@ const HomePage = () => {
             <>
               <div className="flex flex-col gap-2 mt-3">
                 <div className="flex justify-center">
-                  <img src={user.avatar_url} alt="Avater" className="w-25 rounded-full" />
+                  <img src={user.avatar_url} alt="" className="w-25 rounded-full" />
                 </div>
 
                 <p className="text-2xl font-bold mb-2">{user.name || user.login}</p>
 
                 <div className="flex flex-col gap-2 text-slate-700 text-base">
 
-                  <p className="">Username:{" "}{user.login}</p>
-                  <p className="">Bio:{" "}{user.bio || "None"}</p>
+                  <p className="">Username: {user.login}</p>
+                  <div className="w-140">
+                    <p className="wrap-break-word">Bio: {user.bio || "None"}</p>
+                  </div>
 
                   <p className="">
                     📅 Joined GitHub:{" "}
